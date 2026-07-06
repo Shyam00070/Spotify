@@ -1,0 +1,75 @@
+.flex
+{
+    display: flex;
+}
+.justify-center
+{
+    justify-content: center;
+}
+.items-center
+{
+    align-items: center;
+}
+.border
+{
+    border:2px solid red;
+    margin:3px;
+}
+.bg-black
+{
+    background-color:black;
+    color:white;
+}
+.invert
+{
+    filter:invert(1);
+}
+.bg-grey
+{
+    background-color:#121212;
+}
+.m-1
+{
+    margin:5px;
+}
+.rounded
+{
+    border-radius:7px;
+}
+.p-1
+{
+    padding:10px;
+}
+.m-2
+{
+    margin:16px;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.45);
+}
+.extrabtn
+{
+    background-color:rgb(34,34,34);
+    color:grey;
+    border:none;
+    font-size:16px;
+}
+.extrabtn:hover
+{
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
